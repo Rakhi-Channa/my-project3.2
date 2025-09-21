@@ -1,0 +1,79 @@
+.app {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.library {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: #fafafa;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.library h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.library input[type="text"] {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.book-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.book-form input {
+  flex: 1;
+}
+
+.book-form button {
+  padding: 10px 15px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.book-form button:hover {
+  background: #0056b3;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-list li {
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.book-list li button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.book-list li button:hover {
+  background: darkred;
+}
